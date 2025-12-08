@@ -1,0 +1,468 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color:#cad4de;
+}
+.logo{
+    font-size: 19px;
+    font-weight: bolder;
+     font-family: "Roboto", sans-serif;
+    
+   
+}
+nav{
+   display: flex;
+   justify-content: space-around;
+   /*background-color: rgb(78, 116, 229);*/
+   background-image: linear-gradient(to right,rgb(21, 146, 184),rgb(55, 55, 130));
+   padding: 10px;
+   color:cornsilk;
+   position: fixed;
+   width: 100vw;
+  top:0;
+   z-index: 1000;
+   
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+    font-size: 15px;    
+     flex-shrink: 1;
+     list-style-type:none ;
+}
+
+.hero{
+    height: 80vh;
+    background-color:beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    background: linear-gradient(to left,rgb(193,234,234),rgb(176,185,231));
+    font-family: "Roboto", sans-serif;
+   padding-top: 60px;
+
+}
+ul a{
+    text-decoration: none;
+    color: white;
+
+}
+.bold{
+    font-weight: bolder;
+    font-family: "Playwrite NO", cursive;
+}
+.one{
+    font-size: 30px;
+    color: rgb(92, 118, 195);
+    font-weight: bolder;
+}
+.two{
+    font-size: 20px;
+}
+.hero-right img{
+width:130px;
+height:180px;
+border-radius: 30px;
+border: 3px double dodgerblue;
+}
+.btn{
+    background-color:rgb(64, 64, 164);
+    color: whitesmoke;
+    padding:4px;
+    margin-top: 7px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: bolder;
+    transition: all 0.5s;
+
+}
+.btn:hover{
+border-color:cornflowerblue;
+background-color: blueviolet;
+
+}
+
+/* projects */
+.projects{
+       display: flex;
+       flex-direction: column;
+
+       width:auto;
+    background-image: linear-gradient(to right,rgb(120, 120, 216),rgb(220, 165, 174));
+     
+       
+        }
+        .project{
+            display: flex;
+            align-items: center; 
+           
+        }
+   .project-img img{ 
+       width:40vw;
+       height:50vh;
+       margin: 20px;
+       border-radius: 80px;
+       flex-shrink: 1;
+       padding: 10px;
+      
+   }
+   .title p,.text p{
+    margin: 25px;
+    margin-left:10px;
+ 
+   }
+.title p{
+    font-size: 20px;
+    font-weight: bold;
+    color:rgb(22, 46, 91);
+}
+   .row-reverse{
+    flex-direction: row-reverse;
+   } 
+   .pr-btn{
+    margin-left: 12px;
+    padding: 5px;
+   background-color: rgb(89, 0, 89);
+   color:whitesmoke;
+   border: none;
+   border-radius: 5px;
+   cursor:pointer;
+
+   }
+   .pr-btn a{
+    text-decoration: none;
+    color: whitesmoke;
+   }
+   footer{
+    background-color: rgb(20, 17, 17);
+    padding: 5px;
+    color: rgb(162, 141, 141);
+    text-align: center;
+   }
+  
+.heading{
+    color:rgb(47, 109, 111);
+    border-bottom: 1.8px dashed rgb(107, 151, 169);
+border-top: 1.8px dashed rgb(107, 151, 169);
+    text-align: center;
+    font-size: 22px;
+    padding: 10px;
+
+    background-image: linear-gradient(to left,azure,aliceblue,ghostwhite);
+ 
+   
+}
+
+
+/* Eucation*/
+
+ 
+   .education{
+   background:  #f9fbfd;
+display: flex;
+    flex-direction: row;
+   justify-content: space-around;
+   padding: 100px;
+   align-items: center;
+
+   
+   }
+   .eduTitle{
+   border-bottom: 1px solid lightslategrey;
+   margin: 6px;
+   padding: 6px;
+   
+   }
+   .eduTitle p{
+    font-size: 20px;
+   }
+   .uni{
+    
+    font-size: 25px;
+    margin: 9px;
+    color: rgb(0, 88, 143);
+   }
+   .collage{
+    font-size: 20px;
+    margin-top: 5px;
+    color: rgb(61, 60, 60);
+    margin: 9px;
+   }
+   .institute{
+    margin-top: 5px;
+
+   }
+   
+   .cource{
+    width: 40vw;
+    margin-top: 50px;
+    font-family: "Roboto", sans-serif;
+    
+    
+   }
+   .info p{
+    font-size: 15px;
+    margin-top: 5px;
+    color: #808593;
+    margin: 9px;
+   }
+   .eduTitle p{
+    color: rgb(23, 23, 77);
+    
+   }
+    .eduTitle{
+        color:lightslategray ;
+    }
+   
+    
+     i {
+        font-size: 50px;
+        margin: 10px;
+        cursor: pointer;
+        color: grey;
+        
+      }
+
+      i:hover {
+        opacity: 0.7;
+      }
+      .contacts-details {
+        display: flex;
+        justify-content: center;
+        background-color: #f9fbfd;
+        padding: 100px;
+     
+      }
+      .contact {
+        border-bottom: 1px solid rgb(180, 179, 179);
+        border-right: 1px solid rgb(188, 188, 188);
+        gap: 70px;
+        padding: 45px;
+        margin-bottom: 10px;
+        margin-top: 10px;
+       
+      }
+      #linkedin {
+        border-right: none;
+      }
+      .contact p{
+        text-align: center;
+        font-size: smaller;
+        font-family:Arial, Helvetica, sans-serif;
+        color: lightslategray;
+      }
+
+
+      @media(max-width:950px) {
+        .contacts-details{
+            padding: 20px;
+            
+        }
+        .contact_part1{
+            
+            flex-direction: column;
+             margin: 0;
+             padding: 0;
+        }
+        #github{
+            border-right: none;
+            margin-top: 0;
+          margin-bottom: 0;
+            
+        }
+        #youtube{
+            border-bottom: none;
+           margin-top: 0;
+          margin-bottom: 0;
+        
+        }
+        #linkedin{
+            border-bottom: none;
+            margin-top: 0;
+          margin-bottom: 0;
+        }
+        #instagram{
+          margin-top: 0;
+          margin-bottom: 0;
+        }
+        .contact_part2{
+          
+           flex-direction: column;
+          
+           
+          
+        }
+         .education{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px;
+           
+        gap: 30px;
+        }
+        .cource{
+           padding: 0;
+           margin: 0;
+           width: 50vw;
+        }
+        nav{
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    
+   }
+   .hero-right{
+    margin-top: 10px;
+   }
+   .hero{
+    flex-direction: column-reverse;
+    text-align: center;
+    height: 500px;
+    
+   }
+    .one{
+        font-size:40px ;
+
+    }
+    .two{
+        font-size:35px;
+    }
+   .hero-right img{
+    width: 150px;
+    height: 170px;
+    margin-top: 30px;
+   }
+   .hero-left{
+    align-items: center;
+   
+   }
+
+   .project{
+    
+    flex-direction: column;
+    border-bottom:1px solid grey;
+    padding: 20px;
+   }
+   .project-img img{
+    height: 300px;
+    width: 500px;
+    padding: 1px;
+   }
+   .project-info {
+        text-align: center;
+        width: 90vw;
+    }
+      }
+
+
+
+
+
+      @media(max-width:580px) {
+        .contacts-details{
+            padding: 20px;
+            
+        }
+        .contact_part1{
+            
+            flex-direction: column;
+             margin: 0;
+             padding: 0;
+        }
+        #github{
+            border-right: none;
+            margin-top: 0;
+          margin-bottom: 0;
+            
+        }
+        #youtube{
+            border-bottom: none;
+           margin-top: 0;
+          margin-bottom: 0;
+        
+        }
+        #linkedin{
+            border-bottom: none;
+            margin-top: 0;
+          margin-bottom: 0;
+        }
+        #instagram{
+          margin-top: 0;
+          margin-bottom: 0;
+        }
+        .contact_part2{
+          
+           flex-direction: column;
+          
+           
+          
+        }
+         .education{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px;
+           
+        gap: 30px;
+        }
+        .cource{
+           padding: 0;
+           margin: 0;
+           width: 50vw;
+        }
+        nav{
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    
+   }
+   .hero-right{
+    margin-top: 10px;
+   }
+   .hero{
+    flex-direction: column-reverse;
+    text-align: center;
+    height: 500px;
+    
+   }
+    .one{
+        font-size:40px ;
+
+    }
+    .two{
+        font-size:35px;
+    }
+   .hero-right img{
+    width: 150px;
+    height: 170px;
+    margin-top: 30px;
+   }
+   .hero-left{
+    align-items: center;
+   
+   }
+
+   .project{
+    
+    flex-direction: column;
+    border-bottom:1px solid grey;
+    padding: 20px;
+   }
+   .project-img img{
+    height: 250px;
+    width: 450px;
+    padding: 1px;
+   }
+   .project-info {
+        text-align: center;
+        width: 90vw;
+    }
+     
+
+}
+
